@@ -1,0 +1,32 @@
+metric_group,category,count,sample_n,percent,collection_window,sampling_note
+email_platform,Microsoft 365,24,49,49.0,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_platform,Unclassified,11,49,22.4,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_platform,Google Workspace,10,49,20.4,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_platform,Other / Self-Hosted,4,49,8.2,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+dmarc_enforcement,Enforced: reject,20,49,40.8,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+dmarc_enforcement,Unenforced (p=none or not published),18,49,36.7,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+dmarc_enforcement,Enforced: quarantine,11,49,22.4,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_gateway_posture,No external email gateway detected,32,49,65.3,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_gateway_posture,Proofpoint,8,49,16.3,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_gateway_posture,Mimecast,6,49,12.2,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_gateway_posture,Cisco Secure Email,3,49,6.1,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_gateway_binary_summary,"External email gateway detected (Proofpoint, Mimecast, or Cisco Secure Email)",17,49,34.7,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+email_gateway_binary_summary,No external email gateway detected,32,49,65.3,2026-11-10 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_deal_types,acquisition,169,180,93.9,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_deal_types,merger,10,180,5.6,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,physician group,30,180,16.7,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,senior living,20,180,11.1,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,clinic,18,180,10.0,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,behavioral health,13,180,7.2,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,urgent care,13,180,7.2,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,dental,12,180,6.7,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,hospital,12,180,6.7,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,ambulatory surgery,10,180,5.6,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,health system,10,180,5.6,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,home health,8,180,4.4,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,medical group,6,180,3.3,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,physical therapy,6,180,3.3,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,dermatology,3,180,1.7,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,health IT,3,180,1.7,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,hospice,3,180,1.7,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced
+provider_target_verticals,Other provider verticals (<3 each),13,180,7.2,2026-11-08 to 2026-12-08 UTC,Non-random convenience sample from Mobtronic LLC deal research; k>=3 enforced

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference these aggregate healthcare M&A DNS, DMARC, and mail-gateway benchmarks, please cite them as below."
+title: "US Healthcare M&A Public DNS, DMARC & Mail-Gateway Posture Benchmarks (Aggregate Snapshot)"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+authors:
+  - name: "Mobtronic LLC"
+    website: "https://mobtronic.org"
+    email: "info@mobtronic.org"
+repository-code: "https://github.com/mobtronic-llc/cms-chow-healthcare-ma-dns-benchmarks"
+url: "https://mobtronic.org/benchmarks"
+keywords:
+  - healthcare-ma
+  - cms-chow
+  - dns-benchmarks
+  - dmarc
+  - microsoft-365
+  - email-security
+  - post-acquisition-it
+abstract: "Sanitized, k-anonymous (k >= 3) aggregate dataset summarizing observed public MX mail platform, external email gateway, and DMARC enforcement distributions from a non-random convenience sample of healthcare provider organizations profiled during Mobtronic LLC M&A deal research, alongside aggregate tracked healthcare M&A deal composition."

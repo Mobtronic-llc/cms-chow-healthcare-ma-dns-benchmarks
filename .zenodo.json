@@ -1,0 +1,37 @@
+{
+  "title": "US Healthcare M&A Public DNS, DMARC & Mail-Gateway Posture Benchmarks (Aggregate Snapshot)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-08",
+  "version": "1.0.0",
+  "description": "Sanitized, k-anonymous (k >= 3) aggregate dataset published by Mobtronic LLC (https://mobtronic.org/benchmarks) summarizing public DNS mail platform, external email gateway, and DMARC policy posture across a non-random convenience sample of healthcare provider organizations profiled during Mobtronic LLC deal research, alongside aggregate healthcare M&A deal composition. Contains zero organization names, domain names, IP addresses, or personal data.",
+  "creators": [
+    {
+      "name": "Mobtronic LLC",
+      "affiliation": "Mobtronic LLC (https://mobtronic.org)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "healthcare M&A",
+    "CMS CHOW",
+    "Microsoft 365",
+    "DMARC",
+    "DNS benchmarks",
+    "post-acquisition IT integration",
+    "email security"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mobtronic.org/benchmarks",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mobtronic-llc/m365-healthcare-ma-readiness",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

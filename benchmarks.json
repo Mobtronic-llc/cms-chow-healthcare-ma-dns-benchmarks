@@ -1,0 +1,228 @@
+{
+  "dataset_id": "mobtronic-healthcare-ma-dns-benchmarks-v1",
+  "title": "US Healthcare M&A Public DNS, DMARC & Mail-Gateway Posture Benchmarks",
+  "publisher": "Mobtronic LLC",
+  "publisher_url": "https://mobtronic.org",
+  "canonical_url": "https://mobtronic.org/benchmarks",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "k_anonymity_min": 3,
+  "updated_at": "2026-12-08T12:55:52Z",
+  "collection_windows": {
+    "dns_profiled_orgs": "2026-11-10 to 2026-12-08 UTC",
+    "researched_deals": "2026-11-08 to 2026-12-08 UTC",
+    "tracked_signals": "2026-10-28 to 2026-12-08 UTC"
+  },
+  "methodology": "Non-random convenience sample of N=49 healthcare provider organizations with verified MX records profiled during Mobtronic LLC M&A deal research (2026-11-10 to 2026-12-08 UTC), paired with N=180 unique announced/closed US healthcare provider M&A deals tracked (2026-11-08 to 2026-12-08 UTC). This is not a random or statistically representative sample of all US clinics or health systems. Public DNS (MX, SPF, DMARC) records were queried read-only; rows with email_platform=NULL are explicitly labeled 'Unclassified' (never inferred as custom MX or gateway-fronted), and external Secure Email Gateway posture is reported separately. All published category buckets enforce k >= 3 k-anonymity with zero organization names, domains, hostnames, or personal identifiers. Schema also tracks federal CMS Change-of-Ownership (CHOW) filings (current CHOW rows in this snapshot: 0).",
+  "sample_counts": {
+    "tracked_healthcare_signals": 506,
+    "tracked_healthcare_deals": 405,
+    "provider_ma_and_chow_filings": 180,
+    "cms_chow_filings_in_snapshot": 0,
+    "dns_profiled_provider_orgs": 49
+  },
+  "distributions": {
+    "email_platform": [
+      {
+        "category": "Microsoft 365",
+        "count": 24,
+        "sample_n": 49,
+        "percent": 49.0
+      },
+      {
+        "category": "Unclassified",
+        "count": 11,
+        "sample_n": 49,
+        "percent": 22.4
+      },
+      {
+        "category": "Google Workspace",
+        "count": 10,
+        "sample_n": 49,
+        "percent": 20.4
+      },
+      {
+        "category": "Other / Self-Hosted",
+        "count": 4,
+        "sample_n": 49,
+        "percent": 8.2
+      }
+    ],
+    "dmarc_enforcement": [
+      {
+        "category": "Enforced: reject",
+        "count": 20,
+        "sample_n": 49,
+        "percent": 40.8
+      },
+      {
+        "category": "Unenforced (p=none or not published)",
+        "count": 18,
+        "sample_n": 49,
+        "percent": 36.7
+      },
+      {
+        "category": "Enforced: quarantine",
+        "count": 11,
+        "sample_n": 49,
+        "percent": 22.4
+      }
+    ],
+    "email_gateway_posture": [
+      {
+        "category": "No external email gateway detected",
+        "count": 32,
+        "sample_n": 49,
+        "percent": 65.3
+      },
+      {
+        "category": "Proofpoint",
+        "count": 8,
+        "sample_n": 49,
+        "percent": 16.3
+      },
+      {
+        "category": "Mimecast",
+        "count": 6,
+        "sample_n": 49,
+        "percent": 12.2
+      },
+      {
+        "category": "Cisco Secure Email",
+        "count": 3,
+        "sample_n": 49,
+        "percent": 6.1
+      }
+    ],
+    "email_gateway_binary_summary": [
+      {
+        "category": "External email gateway detected (Proofpoint, Mimecast, or Cisco Secure Email)",
+        "count": 17,
+        "sample_n": 49,
+        "percent": 34.7
+      },
+      {
+        "category": "No external email gateway detected",
+        "count": 32,
+        "sample_n": 49,
+        "percent": 65.3
+      }
+    ],
+    "provider_deal_types": [
+      {
+        "category": "acquisition",
+        "count": 169,
+        "sample_n": 180,
+        "percent": 93.9
+      },
+      {
+        "category": "merger",
+        "count": 10,
+        "sample_n": 180,
+        "percent": 5.6
+      }
+    ],
+    "provider_target_verticals": [
+      {
+        "category": "physician group",
+        "count": 30,
+        "sample_n": 180,
+        "percent": 16.7
+      },
+      {
+        "category": "senior living",
+        "count": 20,
+        "sample_n": 180,
+        "percent": 11.1
+      },
+      {
+        "category": "clinic",
+        "count": 18,
+        "sample_n": 180,
+        "percent": 10.0
+      },
+      {
+        "category": "behavioral health",
+        "count": 13,
+        "sample_n": 180,
+        "percent": 7.2
+      },
+      {
+        "category": "urgent care",
+        "count": 13,
+        "sample_n": 180,
+        "percent": 7.2
+      },
+      {
+        "category": "dental",
+        "count": 12,
+        "sample_n": 180,
+        "percent": 6.7
+      },
+      {
+        "category": "hospital",
+        "count": 12,
+        "sample_n": 180,
+        "percent": 6.7
+      },
+      {
+        "category": "ambulatory surgery",
+        "count": 10,
+        "sample_n": 180,
+        "percent": 5.6
+      },
+      {
+        "category": "health system",
+        "count": 10,
+        "sample_n": 180,
+        "percent": 5.6
+      },
+      {
+        "category": "home health",
+        "count": 8,
+        "sample_n": 180,
+        "percent": 4.4
+      },
+      {
+        "category": "medical group",
+        "count": 6,
+        "sample_n": 180,
+        "percent": 3.3
+      },
+      {
+        "category": "physical therapy",
+        "count": 6,
+        "sample_n": 180,
+        "percent": 3.3
+      },
+      {
+        "category": "dermatology",
+        "count": 3,
+        "sample_n": 180,
+        "percent": 1.7
+      },
+      {
+        "category": "health IT",
+        "count": 3,
+        "sample_n": 180,
+        "percent": 1.7
+      },
+      {
+        "category": "hospice",
+        "count": 3,
+        "sample_n": 180,
+        "percent": 1.7
+      },
+      {
+        "category": "Other provider verticals (<3 each)",
+        "count": 13,
+        "sample_n": 180,
+        "percent": 7.2
+      }
+    ]
+  },
+  "key_findings": [
+    "Microsoft 365 accounts for 24/49 (49.0%) of profiled provider organizations, Google Workspace 10/49 (20.4%), Unclassified 11/49 (22.4%), and Other / Self-Hosted 4/49 (8.2%) in Mobtronic LLC's convenience sample (N=49, 2026-11-10 to 2026-12-08 UTC).",
+    "DMARC enforcement is absent or monitor-only (p=none or not published) at 18/49 (36.7%) of profiled provider organizations (N=49, 2026-11-10 to 2026-12-08 UTC).",
+    "External email security gateways (Proofpoint, Mimecast, or Cisco Secure Email) front 17/49 (34.7%) of profiled provider domains, while 32/49 (65.3%) have no external gateway detected (N=49, 2026-11-10 to 2026-12-08 UTC)."
+  ]
+}
